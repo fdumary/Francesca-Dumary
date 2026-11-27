@@ -64,7 +64,14 @@ img {
   justify-content: space-between;
   padding: 0.5rem 1rem;
   position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
   width: 100%;
+}
+
+section[id] {
+  scroll-margin-top: 4rem;
 }
 
 .logo {
@@ -231,6 +238,7 @@ img {
 /* contact styles */
 .contact-info-item {
   display: flex;
+  margin-bottom: 1rem;
 }
 
 .contact-info-icon {
